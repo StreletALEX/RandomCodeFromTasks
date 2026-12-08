@@ -1,0 +1,7 @@
+3
+biologia
+fizica
+chimia
+1
+biologia
+fizica

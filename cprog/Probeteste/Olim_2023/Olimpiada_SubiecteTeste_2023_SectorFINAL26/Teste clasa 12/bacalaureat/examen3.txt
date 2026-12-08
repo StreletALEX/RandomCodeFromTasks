@@ -1,0 +1,16 @@
+4
+biologia
+fizica
+chimia
+geografia
+5
+biologia
+fizica
+chimia
+fizica
+biologia
+chimia
+fizica
+biologia
+fizica
+biologia
