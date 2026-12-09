@@ -1,0 +1,8 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+    "name":  "ReportSectionb2a94e882901ad64f3a02d3a",
+    "displayName":  "Hourly Activity",
+    "displayOption":  "FitToPage",
+    "height":  720,
+    "width":  1280
+}

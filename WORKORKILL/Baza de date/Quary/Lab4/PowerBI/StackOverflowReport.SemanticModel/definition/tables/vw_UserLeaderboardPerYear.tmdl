@@ -1,0 +1,52 @@
+/// Clasamentul userilor per an, dupa reputatia castigata din voturi
+table vw_UserLeaderboardPerYear
+	lineageTag: 5eed2846-48e5-488e-bc06-bf3f4317e2b9
+
+	/// Reputatie castigata in anul respectiv
+	measure 'Rep Gained' = SUM(vw_UserLeaderboardPerYear[RepGained])
+		formatString: #,##0
+		lineageTag: c35b1b8e-0a52-4373-acbb-846681b44275
+
+	column RankNumber
+		dataType: int64
+		lineageTag: d1863681-d964-4665-a6b3-eec60cfa01fd
+		summarizeBy: none
+		sourceColumn: RankNumber
+
+	column YearVoted
+		dataType: int64
+		lineageTag: 76e57ccc-7974-4c46-909e-c53e5c902b0c
+		summarizeBy: none
+		sourceColumn: YearVoted
+
+	column UserId
+		dataType: int64
+		lineageTag: 93165b62-76ab-4d74-ab69-35b3c85fe555
+		summarizeBy: none
+		sourceColumn: UserId
+
+	column DisplayName
+		dataType: string
+		lineageTag: dcc1e3b3-7d15-4c41-b8ad-5fdd813ced18
+		summarizeBy: none
+		sourceColumn: DisplayName
+
+	column ReputationTotal2013
+		dataType: int64
+		lineageTag: 4af1049f-1de9-429b-8c14-95ddd1ebbfd8
+		sourceColumn: ReputationTotal2013
+
+	column RepGained
+		dataType: int64
+		lineageTag: d8329f51-d722-4524-a77d-4ea8df115083
+		sourceColumn: RepGained
+
+	partition vw_UserLeaderboardPerYear = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("Regin", "StackOverflow2013"),
+					Data = Source{[Schema="dbo", Item="vw_UserLeaderboardPerYear"]}[Data]
+				in
+					Data
+

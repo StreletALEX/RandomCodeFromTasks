@@ -1,0 +1,6 @@
+5
+AB111 car Toyota red 15 05 2022 1 John
+CD222 truck Volvo blue 10 08 2024 2 CompanyX
+EF333 bus Mercedes white 01 01 2023 2 School
+GH444 car BMW black 20 12 2023 1 Alice
+IJ555 truck Scania green 05 05 2021 2 LogisticsInc

@@ -1,0 +1,3 @@
+CD456 truck last check: 2Y 10M 8D
+AB123 car last check: 1Y 11M 11D
+EF789 bus last check: 0Y 7M 14D

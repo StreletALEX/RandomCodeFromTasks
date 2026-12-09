@@ -1,0 +1,7 @@
+a 2
+math 2 4 2
+physics 4 2 4 1 2
+sasa 1
+math 2 10 9
+vadim 1
+math 2 8 8

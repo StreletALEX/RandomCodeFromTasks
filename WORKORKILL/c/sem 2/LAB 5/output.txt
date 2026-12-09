@@ -1,0 +1,2 @@
+Initial string: I am studying at TUM
+Modified string: m sI ayintudt Tg aUM

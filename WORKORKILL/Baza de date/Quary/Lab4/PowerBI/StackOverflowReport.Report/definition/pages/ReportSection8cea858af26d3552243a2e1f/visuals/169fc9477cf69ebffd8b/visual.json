@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "169fc9477cf69ebffd8b",
+  "position": {
+    "x": 652.32743325147976,
+    "y": 19.767497977317568,
+    "z": 2000,
+    "height": 680.23448921945749,
+    "width": 603.49008530751871,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "DisplayName"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.DisplayName",
+              "nativeQueryRef": "DisplayName",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "Total Contributions"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.Total Contributions",
+              "nativeQueryRef": "Total Contributions"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_UserOfTheYear"
+                  }
+                },
+                "Property": "Total Contributions"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

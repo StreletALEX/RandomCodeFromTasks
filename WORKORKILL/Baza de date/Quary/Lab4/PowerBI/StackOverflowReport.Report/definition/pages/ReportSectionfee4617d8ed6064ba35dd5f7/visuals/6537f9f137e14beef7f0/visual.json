@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "6537f9f137e14beef7f0",
+  "position": {
+    "x": 852,
+    "y": 20,
+    "z": 2000,
+    "height": 680,
+    "width": 408,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Top50000UsersByCountry"
+                    }
+                  },
+                  "Property": "Country"
+                }
+              },
+              "queryRef": "vw_Top50000UsersByCountry.Country",
+              "nativeQueryRef": "Country",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Top50000UsersByCountry"
+                    }
+                  },
+                  "Property": "Users in Top 50k"
+                }
+              },
+              "queryRef": "vw_Top50000UsersByCountry.Users in Top 50k",
+              "nativeQueryRef": "Users in Top 50k"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Top50000UsersByCountry"
+                  }
+                },
+                "Property": "Users in Top 50k"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1536c5d7ce604cb4f5c2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Top50000UsersByCountry"
+              }
+            },
+            "Property": "Country"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b16959d0000184053516",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Top50000UsersByCountry"
+              }
+            },
+            "Property": "Users in Top 50k"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
