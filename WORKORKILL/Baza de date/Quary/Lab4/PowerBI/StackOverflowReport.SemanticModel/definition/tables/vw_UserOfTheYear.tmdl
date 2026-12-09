@@ -1,0 +1,67 @@
+/// Userii cu cea mai mare contributie per an (top 5)
+table vw_UserOfTheYear
+	lineageTag: 96c8df4a-b9f0-4540-81c8-87c979c25138
+
+	/// Total contributii (intrebari + raspunsuri + comentarii)
+	measure 'Total Contributions' = SUM(vw_UserOfTheYear[TotalContributions])
+		formatString: #,##0
+		lineageTag: 4404bf15-8e6b-4192-affa-6d48d3d88da0
+
+	column RankNumber
+		dataType: int64
+		lineageTag: 2dabafe8-732d-4b99-b3cd-4aa6ca43eaf7
+		summarizeBy: none
+		sourceColumn: RankNumber
+
+	column YearPosted
+		dataType: int64
+		lineageTag: 67aa7ecb-4f84-41f2-94f3-4afdee71a7e8
+		summarizeBy: none
+		sourceColumn: YearPosted
+
+	column UserId
+		dataType: int64
+		lineageTag: b68a0979-f994-46ca-af4c-651eb67dfde2
+		summarizeBy: none
+		sourceColumn: UserId
+
+	column DisplayName
+		dataType: string
+		lineageTag: 27c17d2a-6b8c-42c8-af86-b3df3dc5ae53
+		summarizeBy: none
+		sourceColumn: DisplayName
+
+	column Reputation
+		dataType: int64
+		lineageTag: be42fc8f-a241-46f5-bbb1-c8e852ae2e63
+		sourceColumn: Reputation
+
+	column Questions
+		dataType: int64
+		lineageTag: 57fc7237-0b4a-480a-90c8-7e97f991e5d3
+		sourceColumn: Questions
+
+	column Answers
+		dataType: int64
+		lineageTag: a9fc7af7-97de-4580-ae35-c517b948e9d1
+		sourceColumn: Answers
+
+	column Comments
+		dataType: int64
+		lineageTag: 01ade28c-5eb3-4bab-98b1-4b6361400f7d
+		sourceColumn: Comments
+
+	column TotalContributions
+		dataType: int64
+		lineageTag: 3ba8773c-36d2-4371-b6f7-f498a9e0b8fe
+		sourceColumn: TotalContributions
+
+	partition vw_UserOfTheYear = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("Regin", "StackOverflow2013"),
+					Data = Source{[Schema="dbo", Item="vw_UserOfTheYear"]}[Data]
+				in
+					Data
+

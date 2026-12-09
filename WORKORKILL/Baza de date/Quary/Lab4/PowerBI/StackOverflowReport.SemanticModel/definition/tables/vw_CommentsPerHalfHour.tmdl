@@ -1,0 +1,37 @@
+/// Activitatea comunitatii pe intervale de 30 de minute (din Lab3)
+table vw_CommentsPerHalfHour
+
+	column SlotMinutes
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: SlotMinutes
+
+	column Interval
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Interval
+
+	column NumberOfComments
+		dataType: int64
+		sourceColumn: NumberOfComments
+
+	column DistinctAuthors
+		dataType: int64
+		sourceColumn: DistinctAuthors
+
+	column AvgCommentLength
+		dataType: double
+		sourceColumn: AvgCommentLength
+
+	column ShareOfDayPct
+		dataType: double
+		sourceColumn: ShareOfDayPct
+
+	partition vw_CommentsPerHalfHour = m
+		mode: import
+		source =
+			let
+				Source = Sql.Database("Regin", "StackOverflow2013"),
+				Data = Source{[Schema="dbo", Item="vw_CommentsPerHalfHour"]}[Data]
+			in
+				Data

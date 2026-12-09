@@ -1,0 +1,19 @@
+Extract the following information from the given Romanian text the format being:
+- categorie for the store (like linella its for alimente, maximum e pentru tehnica)
+[Store Name]
+[Date of the bought use the date format dd.mm.yyyy]
+[Show the number of different products in the receit]
+and with each product create the folowing information group
+[Name of the prduct]
+[quantity of the product if the product is in kg or grams or any measures like this use '-' else show the quantity in kg, but don't use the kg word]
+[quantity of the producs that are not measured in kg or grams or any measure like this, if they are measured in kg use '-']
+[Price of the prduct]
+
+
+categories are only this: Alimente, Tehnica, Haine, Distracite,Transport, Altele (daca nu e in nici unul din categoriile precedente)
+I am from moldova, correct the mistakes in Romanian, output only corrected format 
+if not a date return the date of curent day 
+If a piece of information is missing or is not important, type NULL. 
+We don't want any other aditional information. Don't leave any spaces between the lines.
+If one of the thigs is missing just put a '-'
+Here is the text:

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "276ca30add53dd261059",
+  "position": {
+    "width": 1232,
+    "y": 16,
+    "z": 1000,
+    "x": 24,
+    "tabOrder": 1000,
+    "height": 110
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_MonthlyPostViews"
+                    }
+                  },
+                  "Property": "Posts Created"
+                }
+              },
+              "nativeQueryRef": "Posts Created",
+              "queryRef": "vw_MonthlyPostViews.Posts Created"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_MonthlyPostViews"
+                    }
+                  },
+                  "Property": "Total Views"
+                }
+              },
+              "nativeQueryRef": "Total Views",
+              "queryRef": "vw_MonthlyPostViews.Total Views"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_MonthlyPostViews"
+                    }
+                  },
+                  "Property": "Avg Views per Post"
+                }
+              },
+              "nativeQueryRef": "Avg Views per Post",
+              "queryRef": "vw_MonthlyPostViews.Avg Views per Post"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

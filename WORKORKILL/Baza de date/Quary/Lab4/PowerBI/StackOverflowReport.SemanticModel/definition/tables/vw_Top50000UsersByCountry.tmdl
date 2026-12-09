@@ -1,0 +1,29 @@
+/// Numarul de useri din top 50.000 per tara
+table vw_Top50000UsersByCountry
+	lineageTag: ccbd619e-dfde-4ae3-a5c7-c9a2736ca497
+
+	/// Useri din top 50.000 din tara
+	measure 'Users in Top 50k' = SUM(vw_Top50000UsersByCountry[UsersInTop50k])
+		formatString: #,##0
+		lineageTag: 1da7f5ab-91dd-473a-b0c2-feaae29f883b
+
+	column Country
+		dataType: string
+		lineageTag: f2f2d125-15e1-44bb-b95e-587761766001
+		summarizeBy: none
+		sourceColumn: Country
+
+	column UsersInTop50k
+		dataType: int64
+		lineageTag: bf5f25e4-0c42-4b67-a476-7abc89c1669a
+		sourceColumn: UsersInTop50k
+
+	partition vw_Top50000UsersByCountry = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("Regin", "StackOverflow2013"),
+					Data = Source{[Schema="dbo", Item="vw_Top50000UsersByCountry"]}[Data]
+				in
+					Data
+

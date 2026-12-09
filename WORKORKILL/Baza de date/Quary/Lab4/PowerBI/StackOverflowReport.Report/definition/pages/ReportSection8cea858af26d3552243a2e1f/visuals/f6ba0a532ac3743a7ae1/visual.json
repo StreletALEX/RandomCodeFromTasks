@@ -1,0 +1,143 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f6ba0a532ac3743a7ae1",
+  "position": {
+    "x": 24.418673971980525,
+    "y": 19.767497977317568,
+    "z": 1000,
+    "height": 680.23448921945749,
+    "width": 627.90875927949924,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "YearPosted"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.YearPosted",
+              "nativeQueryRef": "YearPosted"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "DisplayName"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.DisplayName",
+              "nativeQueryRef": "DisplayName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "TotalContributions"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.TotalContributions",
+              "nativeQueryRef": "TotalContributions"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "Questions"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.Questions",
+              "nativeQueryRef": "Questions"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "Answers"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.Answers",
+              "nativeQueryRef": "Answers"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "Comments"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.Comments",
+              "nativeQueryRef": "Comments"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_UserOfTheYear"
+                    }
+                  },
+                  "Property": "Reputation"
+                }
+              },
+              "queryRef": "vw_UserOfTheYear.Reputation",
+              "nativeQueryRef": "Reputation"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

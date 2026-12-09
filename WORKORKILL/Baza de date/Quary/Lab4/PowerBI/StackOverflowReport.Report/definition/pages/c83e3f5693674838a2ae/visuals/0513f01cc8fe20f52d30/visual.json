@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0513f01cc8fe20f52d30",
+  "position": {
+    "width": 1232,
+    "y": 140,
+    "z": 2000,
+    "x": 24,
+    "tabOrder": 2000,
+    "height": 560
+  },
+  "visual": {
+    "visualType": "lineStackedColumnComboChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_MonthlyPostViews"
+                    }
+                  },
+                  "Property": "Posts Created"
+                }
+              },
+              "nativeQueryRef": "Posts Created",
+              "queryRef": "vw_MonthlyPostViews.Posts Created"
+            }
+          ]
+        },
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_MonthlyPostViews"
+                    }
+                  },
+                  "Property": "MonthLabel"
+                }
+              },
+              "queryRef": "vw_MonthlyPostViews.MonthLabel",
+              "nativeQueryRef": "MonthLabel",
+              "active": true
+            }
+          ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_MonthlyPostViews"
+                    }
+                  },
+                  "Property": "Avg Views per Post"
+                }
+              },
+              "nativeQueryRef": "Avg Views per Post",
+              "queryRef": "vw_MonthlyPostViews.Avg Views per Post"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_MonthlyPostViews"
+                  }
+                },
+                "Property": "DateKey"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

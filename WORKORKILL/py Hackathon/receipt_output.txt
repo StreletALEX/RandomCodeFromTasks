@@ -1,0 +1,6 @@
+{
+  "company": null,
+  "date": null,
+  "total": null,
+  "items": []
+}

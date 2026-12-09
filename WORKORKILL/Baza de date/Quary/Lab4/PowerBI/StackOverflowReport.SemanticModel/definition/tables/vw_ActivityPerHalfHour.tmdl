@@ -1,0 +1,33 @@
+/// Activitatea (intrebari, raspunsuri, comentarii) per interval de 30 min
+table vw_ActivityPerHalfHour
+
+	column SlotMinutes
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: SlotMinutes
+
+	column Interval
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Interval
+
+	column Questions
+		dataType: int64
+		sourceColumn: Questions
+
+	column Answers
+		dataType: int64
+		sourceColumn: Answers
+
+	column Comments
+		dataType: int64
+		sourceColumn: Comments
+
+	partition vw_ActivityPerHalfHour = m
+		mode: import
+		source =
+			let
+				Source = Sql.Database("Regin", "StackOverflow2013"),
+				Data = Source{[Schema="dbo", Item="vw_ActivityPerHalfHour"]}[Data]
+			in
+				Data

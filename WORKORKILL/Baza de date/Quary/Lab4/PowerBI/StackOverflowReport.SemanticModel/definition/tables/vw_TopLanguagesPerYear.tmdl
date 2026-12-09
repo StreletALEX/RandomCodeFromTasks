@@ -1,0 +1,57 @@
+/// Cele mai folosite limbaje (tag-uri) per an, locul 1 si locul 2
+table vw_TopLanguagesPerYear
+	lineageTag: 49c04d91-21ef-4122-a424-9785d162ff29
+
+	/// Numarul de utilizari ale tag-ului
+	measure '# Tag Uses' = SUM(vw_TopLanguagesPerYear[TimesUsed])
+		formatString: #,##0
+		lineageTag: 1a53c0ca-e11f-483d-82d1-616bd8b38082
+
+	/// Procentul mediu din toate utilizarile de tag-uri (pentru card)
+	measure 'Tag Share %' = AVERAGE(vw_TopLanguagesPerYear[ShareOfAllTagUsesPct])
+		formatString: 0.00
+		lineageTag: 39c6ccae-1fe4-48be-b7e5-699059c07619
+
+	column YearPosted
+		dataType: int64
+		lineageTag: 1c9b814f-9836-441c-8832-7be65514bb44
+		summarizeBy: none
+		sourceColumn: YearPosted
+
+	column RankNumber
+		dataType: int64
+		lineageTag: c5b2786f-f28c-46f7-ade2-47c8633fa315
+		summarizeBy: none
+		sourceColumn: RankNumber
+
+	column RankLabel
+		dataType: string
+		lineageTag: 01f00bd4-9e48-493a-b7f6-b3756bd989f1
+		summarizeBy: none
+		sourceColumn: RankLabel
+
+	column Tag
+		dataType: string
+		lineageTag: cc3d7c40-89a0-41d3-ae1f-e6835426bd54
+		summarizeBy: none
+		sourceColumn: Tag
+
+	column TimesUsed
+		dataType: int64
+		lineageTag: 2850df39-a44e-4dc3-94ba-a1ddc6b1d787
+		sourceColumn: TimesUsed
+
+	column ShareOfAllTagUsesPct
+		dataType: double
+		lineageTag: c792ef13-b204-447f-acd3-b162ea753b51
+		sourceColumn: ShareOfAllTagUsesPct
+
+	partition vw_TopLanguagesPerYear = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("Regin", "StackOverflow2013"),
+					Data = Source{[Schema="dbo", Item="vw_TopLanguagesPerYear"]}[Data]
+				in
+					Data
+

@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["vw_TopLanguagesPerYear","vw_MonthlyPostViews","vw_UserOfTheYear","vw_Top50000UsersByCountry","vw_UserLeaderboardPerYear"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table vw_TopLanguagesPerYear
+ref table vw_MonthlyPostViews
+ref table vw_UserOfTheYear
+ref table vw_Top50000UsersByCountry
+ref table vw_UserLeaderboardPerYear
+ref table vw_CommentsPerHalfHour
+ref table vw_ActivityPerHalfHour
+

@@ -1,0 +1,98 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+    "name":  "3bb318981a1b39d5adc5",
+    "position":  {
+                     "width":  1232,
+                     "y":  366,
+                     "z":  2000,
+                     "x":  24,
+                     "tabOrder":  2000,
+                     "height":  334
+                 },
+    "visual":  {
+                   "visualType":  "clusteredColumnChart",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Category":  {
+                                                                     "projections":  [
+                                                                                         {
+                                                                                             "field":  {
+                                                                                                           "Column":  {
+                                                                                                                          "Expression":  {
+                                                                                                                                             "SourceRef":  {
+                                                                                                                                                               "Entity":  "vw_ActivityPerHalfHour"
+                                                                                                                                                           }
+                                                                                                                                         },
+                                                                                                                          "Property":  "Interval"
+                                                                                                                      }
+                                                                                                       },
+                                                                                             "nativeQueryRef":  "Interval",
+                                                                                             "active":  true,
+                                                                                             "queryRef":  "vw_ActivityPerHalfHour.Interval"
+                                                                                         }
+                                                                                     ]
+                                                                 },
+                                                    "Y":  {
+                                                              "projections":  [
+                                                                                  {
+                                                                                      "field":  {
+                                                                                                    "Aggregation":  {
+                                                                                                                        "Function":  0,
+                                                                                                                        "Expression":  {
+                                                                                                                                           "Column":  {
+                                                                                                                                                          "Expression":  {
+                                                                                                                                                                             "SourceRef":  {
+                                                                                                                                                                                               "Entity":  "vw_ActivityPerHalfHour"
+                                                                                                                                                                                           }
+                                                                                                                                                                         },
+                                                                                                                                                          "Property":  "Questions"
+                                                                                                                                                      }
+                                                                                                                                       }
+                                                                                                                    }
+                                                                                                },
+                                                                                      "nativeQueryRef":  "Sum of Questions",
+                                                                                      "queryRef":  "Sum(vw_ActivityPerHalfHour.Questions)"
+                                                                                  },
+                                                                                  {
+                                                                                      "field":  {
+                                                                                                    "Aggregation":  {
+                                                                                                                        "Function":  0,
+                                                                                                                        "Expression":  {
+                                                                                                                                           "Column":  {
+                                                                                                                                                          "Expression":  {
+                                                                                                                                                                             "SourceRef":  {
+                                                                                                                                                                                               "Entity":  "vw_ActivityPerHalfHour"
+                                                                                                                                                                                           }
+                                                                                                                                                                         },
+                                                                                                                                                          "Property":  "Answers"
+                                                                                                                                                      }
+                                                                                                                                       }
+                                                                                                                    }
+                                                                                                },
+                                                                                      "nativeQueryRef":  "Sum of Answers",
+                                                                                      "queryRef":  "Sum(vw_ActivityPerHalfHour.Answers)"
+                                                                                  }
+                                                                              ]
+                                                          }
+                                                },
+                                 "sortDefinition":  {
+                                                        "sort":  [
+                                                                     {
+                                                                         "field":  {
+                                                                                       "Column":  {
+                                                                                                      "Expression":  {
+                                                                                                                         "SourceRef":  {
+                                                                                                                                           "Entity":  "vw_ActivityPerHalfHour"
+                                                                                                                                       }
+                                                                                                                     },
+                                                                                                      "Property":  "SlotMinutes"
+                                                                                                  }
+                                                                                   },
+                                                                         "direction":  "Ascending"
+                                                                     }
+                                                                 ],
+                                                        "isDefaultSort":  true
+                                                    }
+                             }
+               }
+}

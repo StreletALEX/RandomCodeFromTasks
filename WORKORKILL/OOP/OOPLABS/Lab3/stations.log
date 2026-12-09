@@ -1,0 +1,324 @@
+[ERROR] CarReader: Car rejected: car 8: consumption "lots" is not a number
+[ERROR] CarReader: Car rejected: car 14: unknown type HYDROGEN
+[ERROR] CarReader: Car rejected: car 19: unknown type HYDROGEN
+[ERROR] CarReader: Car rejected: car 24: consumption "lots" is not a number
+[ERROR] CarReader: Car rejected: car 34: expected 5 fields, got 4 ("34 ELECTRIC PEOPLE 16")
+[INFO] Station.north: Station north built: fuel=ELECTRIC restaurant=PEOPLE queue=circular(8)
+[INFO] Station.south: Station south built: fuel=ELECTRIC restaurant=ROBOTS queue=linked(-)
+[INFO] Station.express: Station express built: fuel=GAS restaurant=NONE queue=circular(4)
+[INFO] Station.east: Station east built: fuel=GAS restaurant=PEOPLE queue=linked(-)
+[INFO] Station.west: Station west built: fuel=GAS restaurant=ROBOTS queue=circular(8)
+[INFO] Station.north: Refueling electric car 3
+[INFO] Station.north: Refueling electric car 4
+[INFO] Station.north: Refueling electric car 5
+[INFO] Station.north: Station north served 3 cars
+[INFO] Station.south: Serving dinner to robots in car 2
+[INFO] Station.south: Refueling electric car 2
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Serving dinner to people in car 1
+[INFO] Station.east: Refueling gas car 1
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Serving dinner to people in car 7
+[INFO] Station.north: Refueling electric car 7
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Serving dinner to robots in car 9
+[INFO] Station.south: Refueling electric car 9
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Refueling gas car 10
+[INFO] Station.express: Station express served 1 cars
+[INFO] Station.east: Serving dinner to people in car 11
+[INFO] Station.east: Refueling gas car 11
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Serving dinner to robots in car 6
+[INFO] Station.west: Refueling gas car 6
+[INFO] Station.west: Station west served 1 cars
+[INFO] Station.north: Refueling electric car 15
+[INFO] Station.north: Refueling electric car 16
+[INFO] Station.north: Station north served 2 cars
+[INFO] Station.south: Serving dinner to robots in car 17
+[INFO] Station.south: Refueling electric car 17
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Serving dinner to people in car 12
+[INFO] Station.east: Refueling gas car 12
+[INFO] Station.east: Serving dinner to people in car 13
+[INFO] Station.east: Refueling gas car 13
+[INFO] Station.east: Station east served 2 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Refueling electric car 18
+[INFO] Station.north: Refueling electric car 20
+[INFO] Station.north: Station north served 2 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Refueling gas car 21
+[INFO] Station.express: Refueling gas car 23
+[INFO] Station.express: Station express served 2 cars
+[INFO] Station.east: Serving dinner to people in car 22
+[INFO] Station.east: Refueling gas car 22
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Refueling electric car 27
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Serving dinner to robots in car 28
+[INFO] Station.south: Refueling electric car 28
+[INFO] Station.south: Serving dinner to robots in car 29
+[INFO] Station.south: Refueling electric car 29
+[INFO] Station.south: Station south served 2 cars
+[INFO] Station.express: Refueling gas car 26
+[INFO] Station.express: Station express served 1 cars
+[INFO] Station.east: Serving dinner to people in car 25
+[INFO] Station.east: Refueling gas car 25
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Serving dinner to people in car 32
+[INFO] Station.north: Refueling electric car 32
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Refueling gas car 31
+[INFO] Station.express: Refueling gas car 35
+[INFO] Station.express: Station express served 2 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Serving dinner to robots in car 30
+[INFO] Station.west: Refueling gas car 30
+[INFO] Station.west: Serving dinner to robots in car 33
+[INFO] Station.west: Refueling gas car 33
+[INFO] Station.west: Station west served 2 cars
+[INFO] Station.north: Station north served 0 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station: Final stats: {"TOTAL": 35, "REJECTED": 5, "ELECTRIC": 15, "GAS": 15, "PEOPLE": 15, "ROBOTS": 15, "DINING": 16, "NOT_DINING": 14, "DINING_BY": {"PEOPLE": 8, "ROBOTS": 8}, "CONSUMPTION": {"ELECTRIC": 445, "GAS": 460}, "SERVED": 30, "REJECTED": 5, "UNSERVED": 0}
+[INFO] Station: ELECTRIC: ours 15 vs generator 15 -> OK
+[INFO] Station: GAS: ours 15 vs generator 15 -> OK
+[INFO] Station: PEOPLE: ours 15 vs generator 15 -> OK
+[INFO] Station: ROBOTS: ours 15 vs generator 15 -> OK
+[INFO] Station: DINING: ours 16 vs generator 16 -> OK
+[INFO] Station: NOT_DINING: ours 14 vs generator 14 -> OK
+[INFO] Station: PEOPLE: ours 8 vs generator 8 -> OK
+[INFO] Station: ROBOTS: ours 8 vs generator 8 -> OK
+[INFO] Station: ELECTRIC: ours 445 vs generator 445 -> OK
+[INFO] Station: GAS: ours 460 vs generator 460 -> OK
+[INFO] Station: Comparison with stats-cars.json: ALL MATCH
+[INFO] Station.north: Station north built: fuel=ELECTRIC restaurant=PEOPLE queue=circular(8)
+[INFO] Station.south: Station south built: fuel=ELECTRIC restaurant=ROBOTS queue=linked(-)
+[INFO] Station.express: Station express built: fuel=GAS restaurant=NONE queue=circular(4)
+[INFO] Station.east: Station east built: fuel=GAS restaurant=PEOPLE queue=linked(-)
+[INFO] Station.west: Station west built: fuel=GAS restaurant=ROBOTS queue=circular(8)
+[INFO] Station.north: Serving dinner to people in car 1
+[INFO] Station.north: Refueling electric car 1
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Serving dinner to robots in car 2
+[INFO] Station.west: Refueling gas car 2
+[INFO] Station.west: Station west served 1 cars
+[INFO] Station: Final stats: {"TOTAL": 0, "REJECTED": 0, "ELECTRIC": 1, "GAS": 1, "PEOPLE": 1, "ROBOTS": 1, "DINING": 2, "NOT_DINING": 0, "DINING_BY": {"PEOPLE": 1, "ROBOTS": 1}, "CONSUMPTION": {"ELECTRIC": 24, "GAS": 39}, "SERVED": 2, "REJECTED": 0, "UNSERVED": 0}
+[ERROR] CarReader: Car rejected: car 8: consumption "lots" is not a number
+[ERROR] CarReader: Car rejected: car 14: unknown type HYDROGEN
+[ERROR] CarReader: Car rejected: car 19: unknown type HYDROGEN
+[ERROR] CarReader: Car rejected: car 24: consumption "lots" is not a number
+[ERROR] CarReader: Car rejected: car 34: expected 5 fields, got 4 ("34 ELECTRIC PEOPLE 16")
+[INFO] Station.north: Station north built: fuel=ELECTRIC restaurant=PEOPLE queue=circular(8)
+[INFO] Station.south: Station south built: fuel=ELECTRIC restaurant=ROBOTS queue=linked(-)
+[INFO] Station.express: Station express built: fuel=GAS restaurant=NONE queue=circular(4)
+[INFO] Station.east: Station east built: fuel=GAS restaurant=PEOPLE queue=linked(-)
+[INFO] Station.west: Station west built: fuel=GAS restaurant=ROBOTS queue=circular(8)
+[INFO] Station.north: Refueling electric car 3
+[INFO] Station.north: Refueling electric car 4
+[INFO] Station.north: Refueling electric car 5
+[INFO] Station.north: Station north served 3 cars
+[INFO] Station.south: Serving dinner to robots in car 2
+[INFO] Station.south: Refueling electric car 2
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Serving dinner to people in car 1
+[INFO] Station.east: Refueling gas car 1
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Serving dinner to people in car 7
+[INFO] Station.north: Refueling electric car 7
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Serving dinner to robots in car 9
+[INFO] Station.south: Refueling electric car 9
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Refueling gas car 10
+[INFO] Station.express: Station express served 1 cars
+[INFO] Station.east: Serving dinner to people in car 11
+[INFO] Station.east: Refueling gas car 11
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Serving dinner to robots in car 6
+[INFO] Station.west: Refueling gas car 6
+[INFO] Station.west: Station west served 1 cars
+[INFO] Station.north: Refueling electric car 15
+[INFO] Station.north: Refueling electric car 16
+[INFO] Station.north: Station north served 2 cars
+[INFO] Station.south: Serving dinner to robots in car 17
+[INFO] Station.south: Refueling electric car 17
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Serving dinner to people in car 12
+[INFO] Station.east: Refueling gas car 12
+[INFO] Station.east: Serving dinner to people in car 13
+[INFO] Station.east: Refueling gas car 13
+[INFO] Station.east: Station east served 2 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Refueling electric car 18
+[INFO] Station.north: Refueling electric car 20
+[INFO] Station.north: Station north served 2 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Refueling gas car 21
+[INFO] Station.express: Refueling gas car 23
+[INFO] Station.express: Station express served 2 cars
+[INFO] Station.east: Serving dinner to people in car 22
+[INFO] Station.east: Refueling gas car 22
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Refueling electric car 27
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Serving dinner to robots in car 28
+[INFO] Station.south: Refueling electric car 28
+[INFO] Station.south: Serving dinner to robots in car 29
+[INFO] Station.south: Refueling electric car 29
+[INFO] Station.south: Station south served 2 cars
+[INFO] Station.express: Refueling gas car 26
+[INFO] Station.express: Station express served 1 cars
+[INFO] Station.east: Serving dinner to people in car 25
+[INFO] Station.east: Refueling gas car 25
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Serving dinner to people in car 32
+[INFO] Station.north: Refueling electric car 32
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Refueling gas car 31
+[INFO] Station.express: Refueling gas car 35
+[INFO] Station.express: Station express served 2 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Serving dinner to robots in car 30
+[INFO] Station.west: Refueling gas car 30
+[INFO] Station.west: Serving dinner to robots in car 33
+[INFO] Station.west: Refueling gas car 33
+[INFO] Station.west: Station west served 2 cars
+[INFO] Station.north: Station north served 0 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station: Final stats: {"TOTAL": 35, "REJECTED": 5, "ELECTRIC": 15, "GAS": 15, "PEOPLE": 15, "ROBOTS": 15, "DINING": 16, "NOT_DINING": 14, "DINING_BY": {"PEOPLE": 8, "ROBOTS": 8}, "CONSUMPTION": {"ELECTRIC": 445, "GAS": 460}, "SERVED": 30, "REJECTED": 5, "UNSERVED": 0}
+[INFO] Station: ELECTRIC: ours 15 vs generator 15 -> OK
+[INFO] Station: GAS: ours 15 vs generator 15 -> OK
+[INFO] Station: PEOPLE: ours 15 vs generator 15 -> OK
+[INFO] Station: ROBOTS: ours 15 vs generator 15 -> OK
+[INFO] Station: DINING: ours 16 vs generator 16 -> OK
+[INFO] Station: NOT_DINING: ours 14 vs generator 14 -> OK
+[INFO] Station: PEOPLE: ours 8 vs generator 8 -> OK
+[INFO] Station: ROBOTS: ours 8 vs generator 8 -> OK
+[INFO] Station: ELECTRIC: ours 445 vs generator 445 -> OK
+[INFO] Station: GAS: ours 460 vs generator 460 -> OK
+[INFO] Station: Comparison with stats-cars.json: ALL MATCH
+[ERROR] CarReader: Car rejected: car 8: consumption "lots" is not a number
+[ERROR] CarReader: Car rejected: car 14: unknown type HYDROGEN
+[ERROR] CarReader: Car rejected: car 19: unknown type HYDROGEN
+[ERROR] CarReader: Car rejected: car 24: consumption "lots" is not a number
+[ERROR] CarReader: Car rejected: car 34: expected 5 fields, got 4 ("34 ELECTRIC PEOPLE 16")
+[INFO] Station.north: Station north built: fuel=ELECTRIC restaurant=PEOPLE queue=circular(8)
+[INFO] Station.south: Station south built: fuel=ELECTRIC restaurant=ROBOTS queue=linked(-)
+[INFO] Station.express: Station express built: fuel=GAS restaurant=NONE queue=circular(4)
+[INFO] Station.east: Station east built: fuel=GAS restaurant=PEOPLE queue=linked(-)
+[INFO] Station.west: Station west built: fuel=GAS restaurant=ROBOTS queue=circular(8)
+[INFO] Station.north: Refueling electric car 3
+[INFO] Station.north: Refueling electric car 4
+[INFO] Station.north: Refueling electric car 5
+[INFO] Station.north: Station north served 3 cars
+[INFO] Station.south: Serving dinner to robots in car 2
+[INFO] Station.south: Refueling electric car 2
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Serving dinner to people in car 1
+[INFO] Station.east: Refueling gas car 1
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Serving dinner to people in car 7
+[INFO] Station.north: Refueling electric car 7
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Serving dinner to robots in car 9
+[INFO] Station.south: Refueling electric car 9
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Refueling gas car 10
+[INFO] Station.express: Station express served 1 cars
+[INFO] Station.east: Serving dinner to people in car 11
+[INFO] Station.east: Refueling gas car 11
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Serving dinner to robots in car 6
+[INFO] Station.west: Refueling gas car 6
+[INFO] Station.west: Station west served 1 cars
+[INFO] Station.north: Refueling electric car 15
+[INFO] Station.north: Refueling electric car 16
+[INFO] Station.north: Station north served 2 cars
+[INFO] Station.south: Serving dinner to robots in car 17
+[INFO] Station.south: Refueling electric car 17
+[INFO] Station.south: Station south served 1 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Serving dinner to people in car 12
+[INFO] Station.east: Refueling gas car 12
+[INFO] Station.east: Serving dinner to people in car 13
+[INFO] Station.east: Refueling gas car 13
+[INFO] Station.east: Station east served 2 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Refueling electric car 18
+[INFO] Station.north: Refueling electric car 20
+[INFO] Station.north: Station north served 2 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Refueling gas car 21
+[INFO] Station.express: Refueling gas car 23
+[INFO] Station.express: Station express served 2 cars
+[INFO] Station.east: Serving dinner to people in car 22
+[INFO] Station.east: Refueling gas car 22
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Refueling electric car 27
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Serving dinner to robots in car 28
+[INFO] Station.south: Refueling electric car 28
+[INFO] Station.south: Serving dinner to robots in car 29
+[INFO] Station.south: Refueling electric car 29
+[INFO] Station.south: Station south served 2 cars
+[INFO] Station.express: Refueling gas car 26
+[INFO] Station.express: Station express served 1 cars
+[INFO] Station.east: Serving dinner to people in car 25
+[INFO] Station.east: Refueling gas car 25
+[INFO] Station.east: Station east served 1 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station.north: Serving dinner to people in car 32
+[INFO] Station.north: Refueling electric car 32
+[INFO] Station.north: Station north served 1 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Refueling gas car 31
+[INFO] Station.express: Refueling gas car 35
+[INFO] Station.express: Station express served 2 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Serving dinner to robots in car 30
+[INFO] Station.west: Refueling gas car 30
+[INFO] Station.west: Serving dinner to robots in car 33
+[INFO] Station.west: Refueling gas car 33
+[INFO] Station.west: Station west served 2 cars
+[INFO] Station.north: Station north served 0 cars
+[INFO] Station.south: Station south served 0 cars
+[INFO] Station.express: Station express served 0 cars
+[INFO] Station.east: Station east served 0 cars
+[INFO] Station.west: Station west served 0 cars
+[INFO] Station: Final stats: {"TOTAL": 35, "REJECTED": 5, "ELECTRIC": 15, "GAS": 15, "PEOPLE": 15, "ROBOTS": 15, "DINING": 16, "NOT_DINING": 14, "DINING_BY": {"PEOPLE": 8, "ROBOTS": 8}, "CONSUMPTION": {"ELECTRIC": 445, "GAS": 460}, "SERVED": 30, "REJECTED": 5, "UNSERVED": 0}
+[INFO] Station: ELECTRIC: ours 15 vs generator 15 -> OK
+[INFO] Station: GAS: ours 15 vs generator 15 -> OK
+[INFO] Station: PEOPLE: ours 15 vs generator 15 -> OK
+[INFO] Station: ROBOTS: ours 15 vs generator 15 -> OK
+[INFO] Station: DINING: ours 16 vs generator 16 -> OK
+[INFO] Station: NOT_DINING: ours 14 vs generator 14 -> OK
+[INFO] Station: PEOPLE: ours 8 vs generator 8 -> OK
+[INFO] Station: ROBOTS: ours 8 vs generator 8 -> OK
+[INFO] Station: ELECTRIC: ours 445 vs generator 445 -> OK
+[INFO] Station: GAS: ours 460 vs generator 460 -> OK
+[INFO] Station: Comparison with stats-cars.json: ALL MATCH

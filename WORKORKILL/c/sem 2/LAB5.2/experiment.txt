@@ -1,0 +1,4 @@
+AB123 car last check: 1Y 11M 11D
+AB123 car Toyota red 10 5 2024 1 John
+CD456 truck Volvo blue 12 6 2023 2 CompanyX
+EF789 bus Mercedes white 3 9 2025 1 School

@@ -1,0 +1,188 @@
+vadim 1
+math 2 8 8
+
+student1 2
+math 3 8 9 7
+physics 2 6 7
+student2 3
+math 2 9 10
+chemistry 3 8 7 9
+biology 2 6 7
+student3 1
+history 3 7 8 9
+student4 2
+math 3 6 7 8
+english 2 9 9
+student5 2
+physics 3 8 8 9
+chemistry 2 7 6
+student6 3
+math 2 10 9
+biology 3 7 8 9
+english 2 8 8
+student7 1
+history 2 6 7
+student8 2
+math 3 7 7 8
+physics 2 8 9
+student9 3
+chemistry 2 6 7
+biology 3 8 9 9
+english 2 7 8
+student10 2
+math 3 9 9 8
+history 2 7 6
+
+student11 1
+physics 3 8 7 9
+student12 2
+math 2 6 7
+biology 3 8 8 9
+student13 3
+chemistry 3 7 8 8
+english 2 9 9
+history 2 6 7
+student14 1
+math 3 7 8 7
+student15 2
+physics 2 6 7
+biology 3 9 9 8
+student16 3
+math 2 8 9
+chemistry 2 7 7
+english 3 8 8 9
+student17 1
+history 3 7 7 8
+student18 2
+math 3 6 6 7
+physics 2 8 9
+student19 3
+biology 3 9 8 9
+chemistry 2 7 6
+english 2 8 8
+student20 1
+math 3 9 10 8
+
+student21 2
+physics 2 6 7
+biology 3 8 9 8
+student22 3
+math 2 7 8
+chemistry 3 6 7 8
+english 2 9 9
+student23 1
+history 2 7 8
+student24 2
+math 3 8 8 9
+physics 2 6 7
+student25 3
+biology 3 9 9 8
+chemistry 2 7 7
+english 2 8 9
+student26 1
+math 3 6 7 8
+student27 2
+physics 2 8 8
+history 3 7 7 8
+student28 3
+math 2 9 8
+biology 3 8 9 9
+english 2 7 8
+student29 1
+chemistry 3 6 7 8
+student30 2
+math 3 9 9 9
+physics 2 8 8
+
+student31 3
+biology 3 7 8 9
+chemistry 2 6 7
+english 2 8 9
+student32 1
+history 3 6 7 8
+student33 2
+math 3 8 9 7
+physics 2 6 7
+student34 3
+biology 2 8 9
+chemistry 3 7 7 8
+english 2 9 9
+student35 1
+math 3 7 8 7
+student36 2
+physics 2 8 8
+biology 3 9 9 8
+student37 3
+math 2 6 7
+chemistry 2 7 7
+english 3 8 8 9
+student38 1
+history 3 7 7 8
+student39 2
+math 3 9 8 9
+physics 2 7 7
+student40 3
+biology 3 8 9 9
+chemistry 2 6 7
+english 2 8 8
+
+student41 1
+math 3 7 8 9
+student42 2
+physics 2 6 7
+biology 3 9 8 9
+student43 3
+math 2 8 9
+chemistry 3 7 8 7
+english 2 9 9
+student44 1
+history 3 6 7 8
+student45 2
+math 3 8 8 8
+physics 2 7 7
+student46 3
+biology 3 9 9 9
+chemistry 2 6 6
+english 2 8 9
+student47 1
+math 3 7 7 8
+student48 2
+physics 2 8 9
+history 3 7 7 8
+student49 3
+biology 3 8 9 8
+chemistry 2 7 6
+english 2 9 9
+student50 1
+math 3 9 9 10
+
+student51 2
+physics 2 7 8
+biology 3 8 8 9
+student52 3
+math 2 6 7
+chemistry 3 7 8 9
+english 2 8 9
+student53 1
+history 3 7 8 8
+student54 2
+math 3 8 9 8
+physics 2 7 7
+student55 3
+biology 3 9 9 8
+chemistry 2 6 7
+english 2 8 8
+student56 1
+math 3 7 7 8
+student57 2
+physics 2 8 8
+history 3 7 7 9
+student58 3
+math 2 9 8
+biology 3 8 9 9
+english 2 7 8
+student59 1
+chemistry 3 6 7 8
+student60 2
+math 3 9 8 9
+physics 2 7 8

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e7956e280159b99efda4",
+  "position": {
+    "x": 24.418673971980525,
+    "y": 16.279115981320349,
+    "z": 2000,
+    "height": 683.72287121545469,
+    "width": 811.630211068686,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "YearPosted"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.YearPosted",
+              "nativeQueryRef": "YearPosted",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "RankLabel"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.RankLabel",
+              "nativeQueryRef": "RankLabel",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "# Tag Uses"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.# Tag Uses",
+              "nativeQueryRef": "# Tag Uses"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "72f1511e98652a1dbc15",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "# Tag Uses"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1ee4278dcfa73cdd109f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "YearPosted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d5f45c061f482c337e52",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "RankLabel"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

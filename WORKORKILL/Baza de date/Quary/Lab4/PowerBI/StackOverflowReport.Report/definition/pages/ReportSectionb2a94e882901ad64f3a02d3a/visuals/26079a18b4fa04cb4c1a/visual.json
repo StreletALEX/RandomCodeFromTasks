@@ -1,0 +1,98 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+    "name":  "26079a18b4fa04cb4c1a",
+    "position":  {
+                     "width":  1232,
+                     "y":  20,
+                     "z":  1000,
+                     "x":  24,
+                     "tabOrder":  1000,
+                     "height":  330
+                 },
+    "visual":  {
+                   "visualType":  "lineChart",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Category":  {
+                                                                     "projections":  [
+                                                                                         {
+                                                                                             "field":  {
+                                                                                                           "Column":  {
+                                                                                                                          "Expression":  {
+                                                                                                                                             "SourceRef":  {
+                                                                                                                                                               "Entity":  "vw_CommentsPerHalfHour"
+                                                                                                                                                           }
+                                                                                                                                         },
+                                                                                                                          "Property":  "Interval"
+                                                                                                                      }
+                                                                                                       },
+                                                                                             "nativeQueryRef":  "Interval",
+                                                                                             "active":  true,
+                                                                                             "queryRef":  "vw_CommentsPerHalfHour.Interval"
+                                                                                         }
+                                                                                     ]
+                                                                 },
+                                                    "Y":  {
+                                                              "projections":  [
+                                                                                  {
+                                                                                      "field":  {
+                                                                                                    "Aggregation":  {
+                                                                                                                        "Function":  0,
+                                                                                                                        "Expression":  {
+                                                                                                                                           "Column":  {
+                                                                                                                                                          "Expression":  {
+                                                                                                                                                                             "SourceRef":  {
+                                                                                                                                                                                               "Entity":  "vw_CommentsPerHalfHour"
+                                                                                                                                                                                           }
+                                                                                                                                                                         },
+                                                                                                                                                          "Property":  "NumberOfComments"
+                                                                                                                                                      }
+                                                                                                                                       }
+                                                                                                                    }
+                                                                                                },
+                                                                                      "nativeQueryRef":  "Sum of NumberOfComments",
+                                                                                      "queryRef":  "Sum(vw_CommentsPerHalfHour.NumberOfComments)"
+                                                                                  },
+                                                                                  {
+                                                                                      "field":  {
+                                                                                                    "Aggregation":  {
+                                                                                                                        "Function":  0,
+                                                                                                                        "Expression":  {
+                                                                                                                                           "Column":  {
+                                                                                                                                                          "Expression":  {
+                                                                                                                                                                             "SourceRef":  {
+                                                                                                                                                                                               "Entity":  "vw_CommentsPerHalfHour"
+                                                                                                                                                                                           }
+                                                                                                                                                                         },
+                                                                                                                                                          "Property":  "DistinctAuthors"
+                                                                                                                                                      }
+                                                                                                                                       }
+                                                                                                                    }
+                                                                                                },
+                                                                                      "nativeQueryRef":  "Sum of DistinctAuthors",
+                                                                                      "queryRef":  "Sum(vw_CommentsPerHalfHour.DistinctAuthors)"
+                                                                                  }
+                                                                              ]
+                                                          }
+                                                },
+                                 "sortDefinition":  {
+                                                        "sort":  [
+                                                                     {
+                                                                         "field":  {
+                                                                                       "Column":  {
+                                                                                                      "Expression":  {
+                                                                                                                         "SourceRef":  {
+                                                                                                                                           "Entity":  "vw_CommentsPerHalfHour"
+                                                                                                                                       }
+                                                                                                                     },
+                                                                                                      "Property":  "SlotMinutes"
+                                                                                                  }
+                                                                                   },
+                                                                         "direction":  "Ascending"
+                                                                     }
+                                                                 ],
+                                                        "isDefaultSort":  true
+                                                    }
+                             }
+               }
+}

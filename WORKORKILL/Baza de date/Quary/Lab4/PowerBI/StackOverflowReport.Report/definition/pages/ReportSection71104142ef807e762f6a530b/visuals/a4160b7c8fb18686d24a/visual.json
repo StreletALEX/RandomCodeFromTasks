@@ -1,0 +1,161 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "a4160b7c8fb18686d24a",
+  "position": {
+    "x": 852,
+    "y": 16,
+    "z": 2000,
+    "height": 684,
+    "width": 408,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "YearPosted"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.YearPosted",
+              "nativeQueryRef": "YearPosted"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "RankLabel"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.RankLabel",
+              "nativeQueryRef": "RankLabel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "Tag"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.Tag",
+              "nativeQueryRef": "Tag"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_TopLanguagesPerYear"
+                    }
+                  },
+                  "Property": "TimesUsed"
+                }
+              },
+              "queryRef": "vw_TopLanguagesPerYear.TimesUsed",
+              "nativeQueryRef": "TimesUsed"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2c86dae488376d4067d5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "YearPosted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9f31b85b7257345dcd33",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "RankLabel"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "bf24db6eb2a864ce1a7f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "Tag"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "95f75a67765cb1d6a88c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_TopLanguagesPerYear"
+              }
+            },
+            "Property": "TimesUsed"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+// The gas fuel service. Counts into the shared Stats.
+public class GasStation implements Refuelable {
+    private final Stats stats;
+    private final Logger logger;
+
+    public GasStation(Stats stats, Logger logger) {
+        this.stats = stats;
+        this.logger = logger;
+    }
+
+    @Override
+    public boolean accepts(CarType type) {
+        return type == CarType.GAS;
+    }
+
+    @Override
+    public void refuel(Car car) {
+        logger.info("Refueling gas car %", car.getId());
+        stats.countRefuel(car);
+    }
+}

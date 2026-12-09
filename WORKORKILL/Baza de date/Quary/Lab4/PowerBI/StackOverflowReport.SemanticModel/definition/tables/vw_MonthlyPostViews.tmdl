@@ -1,0 +1,75 @@
+/// Vazute posturi create in fiecare luna
+table vw_MonthlyPostViews
+	lineageTag: 27d7ee74-daa2-49bd-8d27-8b1705d7508f
+
+	/// Posturi create in luna
+	measure 'Posts Created' = SUM(vw_MonthlyPostViews[PostsCreated])
+		formatString: #,##0
+		lineageTag: 330576f4-4108-486a-855e-133649541d59
+
+	/// Total views pe luna (avantajeaza lunile vechi)
+	measure 'Total Views' = SUM(vw_MonthlyPostViews[TotalViews])
+		formatString: #,##0
+		lineageTag: cc771f07-7142-43a8-a232-b7277d33b5b9
+
+	/// Views medii pe post - trend-ul corect de comparat intre luni
+	measure 'Avg Views per Post' = AVERAGE(vw_MonthlyPostViews[AvgViewsPerPost])
+		formatString: #,##0
+		lineageTag: 52f4b2b7-2a01-47af-8217-38cd0f71f067
+
+	column YearPosted
+		dataType: int64
+		lineageTag: 5dee46d8-fbf9-4d2b-b3f1-ce91f98d9387
+		summarizeBy: none
+		sourceColumn: YearPosted
+
+	column MonthNumber
+		dataType: int64
+		lineageTag: f4e9b234-4ed5-4163-b8e2-2272919a1ea9
+		summarizeBy: none
+		sourceColumn: MonthNumber
+
+	column MonthName
+		dataType: string
+		lineageTag: 2c406347-72c2-47c6-8abd-8d1398b4abd4
+		summarizeBy: none
+		sourceColumn: MonthName
+
+	column DateKey
+		dataType: string
+		lineageTag: a0125c65-8c31-4d40-9360-43ce7000a683
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column MonthLabel
+		dataType: string
+		lineageTag: cb774349-ba7a-404b-8ede-6b568fe22634
+		summarizeBy: none
+		sourceColumn: MonthLabel
+
+	column PostsCreated
+		dataType: int64
+		lineageTag: 26bc850b-1a0c-4255-9ab8-71d1802cd552
+		sourceColumn: PostsCreated
+
+	column TotalViews
+		dataType: int64
+		lineageTag: 413480bf-9505-4004-b7c2-3021de025baa
+		sourceColumn: TotalViews
+
+	column AvgViewsPerPost
+		dataType: double
+		lineageTag: e0f5c7b6-5719-45b9-918e-6c068f2bf5a9
+		sourceColumn: AvgViewsPerPost
+
+	partition vw_MonthlyPostViews = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database("Regin", "StackOverflow2013"),
+					Data = Source{[Schema="dbo", Item="vw_MonthlyPostViews"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table
+
